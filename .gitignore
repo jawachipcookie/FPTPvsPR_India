@@ -1,0 +1,30 @@
+# Environment Runtimes
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Local Storage Engines
+*.db
+*.sqlite3
+*.sqlite
+
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# Node dependencies and build artifacts
+node_modules/
+.next/
+dist/
+build/
+
+# Misc
+.vscode/
+.DS_Store

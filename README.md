@@ -12,7 +12,7 @@ The goal of Electoral Delta is to decouple complex political science algorithms 
 
 ### Inspiration
 This project was initially sparked by:
-[INSERT LINK TO THE YOUTUBE VIDEO THAT STARTED IT ALL HERE]
+[[THE YOUTUBE VIDEO](https://youtu.be/-gy78kmy0Jg?si=fxobUtaev-g_D1bI)]
 
 ## Architecture
 

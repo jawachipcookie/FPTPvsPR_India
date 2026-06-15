@@ -19,3 +19,13 @@ This project was initially sparked by:
 - **Frontend:** Next.js, TailwindCSS, Recharts, and Lucide Icons for a premium, interactive "scrollytelling" experience.
 - **Backend:** FastAPI and SQLAlchemy (SQLite) for high-throughput mathematical simulations and data aggregations.
 - **Data Ingestion:** Custom Python scripts to clean and ingest raw Kaggle/ECI datasets into a normalized database schema.
+
+
+The data -  https://docs.google.com/document/d/1klk1JZVG1jwthK6mtHtziEaGbw05u1kWsxAeLC9AjxE/edit?usp=sharing
+
+<img width="1756" height="331" alt="Screenshot 2026-06-15 185404" src="https://github.com/user-attachments/assets/f09bdc0d-d804-4a9e-91c6-fee26ef21a86" />
+<img width="856" height="314" alt="Screenshot 2026-06-15 185345" src="https://github.com/user-attachments/assets/cf979bd1-60d0-47a1-b191-3f04b8976345" />
+<img width="848" height="329" alt="Screenshot 2026-06-15 185304" src="https://github.com/user-attachments/assets/c86b8403-2af3-414e-adec-58e5ebc6518a" />
+<img width="1801" height="730" alt="Screenshot 2026-06-15 185236" src="https://github.com/user-attachments/assets/00f7878d-933c-4eb4-a9b1-1f61b918766b" />
+<img width="1800" height="725" alt="Screenshot 2026-06-15 185222" src="https://github.com/user-attachments/assets/6d0c0a41-82e9-400d-be83-896e504f5432" />
+<img width="1807" height="728" alt="Screenshot 2026-06-15 185200" src="https://github.com/user-attachments/assets/7d7ae493-e63f-44ad-91e9-aa69e9ff54e1" />
